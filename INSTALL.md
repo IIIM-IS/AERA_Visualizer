@@ -45,6 +45,13 @@ Launch Visual Studio and open the project `AERA_Visualizer.sln` from the cloned 
 If a dialog box appears asking to retarget the Windows version, click cancel. 
 
 In the Solution Configurations drop-down, make sure you select Release (unless you plan to debug the Visualizer).
+
+If you want to use TCP communication (for example with Webots), install protobuf with vcpkg as described in
+[AERA_Protobuf/README.md](submodules/AERA/AERA/IODevices/TCP/AERA_Protobuf/README.md), but for x64 since the
+Visualizer is 64-bit: `vcpkg install protobuf:x64-windows` . In the AERA_Visualizer Solution Configuration Manager,
+check the box to build tcp_io_device . This builds tcp_io_device.dll in the same folder as AeraVisualizer.exe . (The
+Visualizer loads it only if `settings.xml` sets `io_device="tcp_io_device"`.)
+
 On the Build menu, click Build Solution. (Don't worry about all the compiler warnings.)
 
 Run in Visual Studio

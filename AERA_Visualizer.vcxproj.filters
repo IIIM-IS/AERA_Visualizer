@@ -279,9 +279,6 @@
     <ClCompile Include="submodules\AERA\AERA\test_mem.cpp">
       <Filter>AERA</Filter>
     </ClCompile>
-    <ClCompile Include="submodules\AERA\AERA\IODevices\TCP\tcp_io_device.cpp">
-      <Filter>AERA\TCP</Filter>
-    </ClCompile>
     <ClCompile Include="submodules\AERA\AERA\IODevices\video_screen\video_screen.cpp">
       <Filter>AERA\video_screen</Filter>
     </ClCompile>
@@ -306,9 +303,6 @@
     <ClCompile Include="submodules\AERA\AERA\main.cpp">
       <Filter>AERA</Filter>
     </ClCompile>
-    <ClCompile Include="submodules\AERA\AERA\IODevices\TCP\AERA_Protobuf\tcp_data_message.pb.cc">
-      <Filter>AERA\TCP\AERA_Protobuf</Filter>
-    </ClCompile>
     <ClCompile Include="views\explanation-log.cpp">
       <Filter>views</Filter>
     </ClCompile>
@@ -326,9 +320,6 @@
     </ClCompile>
     <ClCompile Include="views\task-environment.cpp">
       <Filter>views</Filter>
-    </ClCompile>
-    <ClCompile Include="submodules\AERA\AERA\IODevices\TCP\AERA_Protobuf\tcp_connection.cpp">
-      <Filter>AERA\TCP\AERA_Protobuf</Filter>
     </ClCompile>
     <ClCompile Include="graphics-items\reduction-marker-item.cpp">
       <Filter>graphics-items</Filter>
@@ -608,9 +599,6 @@
     <ClInclude Include="submodules\AERA\AERA\test_mem.h">
       <Filter>AERA</Filter>
     </ClInclude>
-    <ClInclude Include="submodules\AERA\AERA\IODevices\TCP\tcp_io_device.h">
-      <Filter>AERA\TCP</Filter>
-    </ClInclude>
     <ClInclude Include="submodules\AERA\AERA\IODevices\video_screen\video_screen.h">
       <Filter>AERA\video_screen</Filter>
     </ClInclude>
@@ -634,15 +622,6 @@
     </ClInclude>
     <ClInclude Include="submodules\AERA\AERA\main.h">
       <Filter>AERA</Filter>
-    </ClInclude>
-    <ClInclude Include="submodules\AERA\AERA\IODevices\TCP\AERA_Protobuf\tcp_data_message.pb.h">
-      <Filter>AERA\TCP\AERA_Protobuf</Filter>
-    </ClInclude>
-    <ClInclude Include="submodules\AERA\AERA\IODevices\TCP\AERA_Protobuf\utils.h">
-      <Filter>AERA\TCP\AERA_Protobuf</Filter>
-    </ClInclude>
-    <ClInclude Include="submodules\AERA\AERA\IODevices\TCP\AERA_Protobuf\tcp_connection.h">
-      <Filter>AERA\TCP\AERA_Protobuf</Filter>
     </ClInclude>
     <ClInclude Include="graphics-items\reduction-marker-item.hpp">
       <Filter>graphics-items</Filter>
@@ -709,9 +688,6 @@
     <Filter Include="AERA">
       <UniqueIdentifier>{1700dbb8-d407-4371-8464-3cd5441be005}</UniqueIdentifier>
     </Filter>
-    <Filter Include="AERA\TCP">
-      <UniqueIdentifier>{56b30223-17c7-4452-8952-f5a3d1d61655}</UniqueIdentifier>
-    </Filter>
     <Filter Include="AERA\video_screen">
       <UniqueIdentifier>{f6c7d77b-50fa-4ec4-b066-14ac5943103c}</UniqueIdentifier>
     </Filter>
@@ -723,9 +699,6 @@
     </Filter>
     <Filter Include="usr_operators\TestProgram">
       <UniqueIdentifier>{879a16b2-cbbb-4d5b-936b-e2b33accdaf1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="AERA\TCP\AERA_Protobuf">
-      <UniqueIdentifier>{87fa3823-719a-413e-a685-93bf8e623e16}</UniqueIdentifier>
     </Filter>
     <Filter Include="views">
       <UniqueIdentifier>{b52052e6-842a-4ea7-8d49-098cb620080a}</UniqueIdentifier>
@@ -757,9 +730,6 @@
   <ItemGroup>
     <None Include="submodules\AERA\r_exec\r_exec.vcxproj">
       <Filter>r_exec</Filter>
-    </None>
-    <None Include="submodules\AERA\AERA\IODevices\TCP\AERA_Protobuf\tcp_data_message.proto">
-      <Filter>AERA\TCP\AERA_Protobuf</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
